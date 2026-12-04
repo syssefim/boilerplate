@@ -1,0 +1,24 @@
+git status
+git branch --show-current
+
+
+git switch main
+git pull
+git switch -c feature/my-change
+git branch --show-current
+
+
+git push -u origin feature/my-change
+
+
+
+
+# Check what branch your on
+git branch #or
+git --no-pager branch
+
+
+# Switch branch
+git switch main
+git switch feature/my-change
+
