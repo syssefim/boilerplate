@@ -12,3 +12,10 @@ Perm Aliases:
 $ nano ~/.bashrc
 $ alias shortname='your long command here'
 $ source ~/.bashrc
+
+
+
+
+Sudo Update:
+sudo pacman -Sy
+
