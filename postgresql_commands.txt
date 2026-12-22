@@ -1,4 +1,4 @@
-psql -U postgres        OR      psql -U postgres -d my_database
+psql -U postgres        OR      psql -U postgres -d my_database		OR	sudo -u postgres psql
 
 \l      List databases
 \c my_database  Connect to a database
